@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About us – Kalinga Humanitarian Aid Youth Federation (KHAYF)</title>
+<meta name="description" content="KHAYF is a youth group from Balikuda, Odisha that organises blood donation camps every six months.">
+<meta name="theme-color" content="#e53935">
+<link rel="canonical" href="https://manoranjan2050.github.io/KHAYF-Website/about.html">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/logo-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website"><meta property="og:title" content="About us – Kalinga Humanitarian Aid Youth Federation (KHAYF)">
+<meta property="og:description" content="KHAYF is a youth group from Balikuda, Odisha that organises blood donation camps every six months."><meta property="og:url" content="https://manoranjan2050.github.io/KHAYF-Website/about.html">
+<meta property="og:image" content="https://manoranjan2050.github.io/KHAYF-Website/assets/img/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/css/style.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NGO", "name": "Kalinga Humanitarian Aid Youth Federation", "alternateName": "KHAYF", "email": "mtpcode.in@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Balikuda", "addressRegion": "Odisha", "addressCountry": "IN"}, "logo": "https://manoranjan2050.github.io/KHAYF-Website/assets/img/logo-512.png", "url": "https://manoranjan2050.github.io/KHAYF-Website/"}</script>
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap bar">
+  <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="KHAYF logo" width="42" height="42"><span>Kalinga Raktabir<small><span data-i18n="brand_sub">KHAYF • Balikuda, Odisha</span></small></span></a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="index.html"><span data-i18n="n_home">Home</span></a><a href="about.html" aria-current="page"><span data-i18n="n_about">About</span></a><a href="camps.html"><span data-i18n="n_camps">Camps</span></a><a href="updates.html"><span data-i18n="n_updates">Updates</span></a><a href="gallery.html"><span data-i18n="n_gallery">Gallery</span></a><a href="certificate.html"><span data-i18n="n_cert">Certificate</span></a><a href="donate.html"><span data-i18n="n_donate">Donate</span></a><a href="need-blood.html"><span data-i18n="n_need">Need blood?</span></a><a href="contact.html"><span data-i18n="n_contact">Contact</span></a></nav>
+  <div class="tools">
+    <button class="icon-btn lang-btn" id="langBtn" aria-label="Language">ଓଡ଼ିଆ</button>
+    <button class="icon-btn" id="themeBtn" aria-label="Dark mode">🌙</button>
+    <button class="icon-btn burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="wrap"><span class="eyebrow"><span data-i18n="ab_eb">About us</span></span><h1 style="font-size:clamp(2rem,5vw,3.2rem)"><span data-i18n="ab_t">Young people. Big heart.</span></h1><p class="lead"><span data-i18n="ab_l">Kalinga Humanitarian Aid Youth Federation (KHAYF) is a youth group from Balikuda, Odisha. Our volunteers organise blood donation camps every six months so that hospitals and patients in our region have blood when they need it.</span></p></div></section>
+<section class="section"><div class="wrap">
+ <div class="grid g3">
+  <div class="card hover rv"><div class="ico">🎯</div><h3><span data-i18n="ab1">Our mission</span></h3><p><span data-i18n="ab1d">Make voluntary blood donation a habit in every village around us, and make sure no patient waits for blood.</span></p></div>
+  <div class="card hover rv d1"><div class="ico">🩸</div><h3><span data-i18n="ab2">What we do</span></h3><p><span data-i18n="ab2d">Blood donation camps every six months, an emergency donor network, awareness drives and recognition for our donors.</span></p></div>
+  <div class="card hover rv d2"><div class="ico">📱</div><h3><span data-i18n="ab3">Our own app</span></h3><p><span data-i18n="ab3d">We built the Kalinga Raktabir app so donors get instant certificates with QR codes, camp alerts and a reminder for the next donation.</span></p></div>
+ </div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="wrap">
+ <div class="center"><span class="eyebrow"><span data-i18n="tm_eb">The people</span></span><h2><span data-i18n="tm_t">Our team</span></h2></div>
+ <div class="grid g3" id="team" style="margin-top:24px"></div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="wrap center">
+ <h2><span data-i18n="ab_cta">Want to help?</span></h2>
+ <p class="lead"><span data-i18n="ab_cta_d">Donate blood, volunteer at a camp or spread the word. Every hand matters.</span></p>
+ <div class="btn-row" style="justify-content:center"><a class="btn" href="contact.html"><span data-i18n="ab_b1">Get in touch</span></a><a class="store" href="https://play.google.com/store/apps/details?id=in.khayf.raktabir_donor" target="_blank" rel="noopener" data-play>▶ <span><small><span data-i18n="get_on">GET IT ON</span></small>Google Play</span></a></div>
+</div></section>
+<script>fetch('data/team.json').then(r=>r.json()).then(t=>{var b=document.getElementById('team');var m=(t.members||[]);if(!m.length){b.closest('section').style.display='none';return}b.innerHTML=m.map(p=>'<div class="card hover center"><img src="'+(p.photo||'assets/img/logo-192.png')+'" alt="" style="width:110px;height:110px;border-radius:50%;object-fit:cover;margin:0 auto 12px;background:#fff"><h3>'+p.name+'</h3><p class="note">'+(p.role||'')+'</p></div>').join('')}).catch(()=>{document.getElementById('team').closest('section').style.display='none'})</script>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+ <div class="foot">
+  <div><h4>Kalinga Raktabir</h4><p>Kalinga Humanitarian Aid Youth Federation<br>Balikuda, Odisha, India</p>
+   <p><span data-i18n="f_tag">Donate Blood. Save Lives.</span></p></div>
+  <div><h4><span data-i18n="f_explore">Explore</span></h4><ul><li><a href="index.html"><span data-i18n="n_home">Home</span></a></li><li><a href="about.html"><span data-i18n="n_about">About</span></a></li><li><a href="camps.html"><span data-i18n="n_camps">Camps</span></a></li><li><a href="updates.html"><span data-i18n="n_updates">Updates</span></a></li><li><a href="gallery.html"><span data-i18n="n_gallery">Gallery</span></a></li></ul></div>
+  <div><h4><span data-i18n="f_help">Help</span></h4><ul><li><a href="certificate.html"><span data-i18n="n_cert">Certificate</span></a></li><li><a href="donate.html"><span data-i18n="n_donate">Donate</span></a></li><li><a href="need-blood.html"><span data-i18n="n_need">Need blood?</span></a></li><li><a href="contact.html"><span data-i18n="n_contact">Contact</span></a></li></ul></div>
+  <div><h4><span data-i18n="f_legal">Legal & contact</span></h4><ul>
+   <li><a href="mailto:mtpcode.in@gmail.com">mtpcode.in@gmail.com</a></li>
+   <li><a href="https://mtpcode.com/legal/kalinga-raktabir/privacy.html" target="_blank" rel="noopener"><span data-i18n="f_priv">Privacy policy</span></a></li>
+   <li><a href="https://mtpcode.com/legal/kalinga-raktabir/terms.html" target="_blank" rel="noopener"><span data-i18n="f_terms">Terms of use</span></a></li>
+   <li><a href="https://mtpcode.com/legal/kalinga-raktabir/data-deletion.html" target="_blank" rel="noopener"><span data-i18n="f_del">Data deletion</span></a></li></ul></div>
+ </div>
+ <div class="copy"><span>© <span id="yr"></span> Kalinga Humanitarian Aid Youth Federation</span>
+ <span><span data-i18n="f_med">Information on this site is general, not medical advice. The camp doctor decides.</span></span>
+ <span>Website by <a href="https://mtpcode.com" target="_blank" rel="noopener">MTP Code</a></span></div>
+</div>
+<script>document.getElementById('yr').textContent=new Date().getFullYear()</script></footer>
+<button class="to-top" aria-label="Back to top">↑</button>
+<script src="assets/js/i18n.js?v=1"></script>
+<script src="assets/js/app.js?v=1"></script>
+</body>
+</html>

@@ -19,6 +19,7 @@ Live: https://manoranjan2050.github.io/KHAYF-Website/ (custom domain can be adde
 | Next camps, notices, community links | Post them in the **Raktabir Admin app** - the website reads them live (no deploy needed) |
 | Long news stories | Edit `data/news.json` (`[{"title","body","date":"2026-12-27"}]`) |
 | Camp photos | `python tools/add_photos.py "C:/photos/camp" --album "Camp Dec 2026"` then commit + push |
+| New admin app release | Update `data/admin-version.json` (`version`, `build` = the +N of pubspec) - volunteers' phones then show an update note on the home screen |
 | Team | Edit `data/team.json` (`{"members":[{"name","role","photo"}]}`); the section stays hidden while empty |
 | Texts, pages, translations | Edit `tools/build.py`, run `python tools/build.py`, commit the generated files |
 

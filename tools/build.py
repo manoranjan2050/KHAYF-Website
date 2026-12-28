@@ -445,6 +445,42 @@ PAGES["contact.html"] = (
 )
 
 
+# ---- volunteer app download (not in the menu, not in the sitemap)
+ADMIN_APK = "https://github.com/manoranjan2050/KHAYF-Website/releases/download/admin-v1.9.0/Raktabir-Admin-1.9.0.apk"
+PAGES["volunteer-app.html"] = (
+    "Raktabir Admin - volunteer app download",
+    "Download the Raktabir Admin Android app for KHAYF volunteers.",
+    head(x('va_eb', 'For volunteers', 'ସ୍ବେଚ୍ଛାସେବୀଙ୍କ ପାଇଁ'), x('va_t', 'Raktabir Admin app', 'ରକ୍ତବୀର ଆଡମିନ୍ ଆପ୍'), x('va_l', 'The camp tool of Kalinga Humanitarian Aid Youth Federation: register donors, give certificates, check-in and reports. Only for KHAYF volunteers and admins with a login.', 'କଳିଙ୍ଗ ହ୍ୟୁମାନିଟାରିଆନ୍ ଏଡ୍ ୟୁଥ୍ ଫେଡେରେସନ୍‌ର ଶିବିର ଆପ୍: ଦାତା ପଞ୍ଜୀକରଣ, ସାର୍ଟିଫିକେଟ୍, ଚେକ୍-ଇନ୍ ଓ ରିପୋର୍ଟ। କେବଳ ଲଗଇନ୍ ଥିବା KHAYF ସ୍ବେଚ୍ଛାସେବୀ ଓ ଆଡମିନ୍‌ଙ୍କ ପାଇଁ।'))
+    + f"""
+<section class="section" style="padding-top:30px"><div class="wrap" style="max-width:820px">
+ <div class="card center rv">
+  <img src="assets/img/logo-192.png" alt="" width="96" height="96" style="margin:0 auto 10px;border-radius:50%">
+  <h2 style="margin-bottom:4px">Raktabir Admin <span id="vaVer">1.9.0</span></h2>
+  <p class="note">Android • <span id="vaSize">83 MB</span> • {x('va_free', 'free, no ads', 'ମାଗଣା, ବିଜ୍ଞାପନ ନାହିଁ')}</p>
+  <div class="btn-row" style="justify-content:center"><a class="btn" id="vaBtn" href="{ADMIN_APK}">⬇️ {x('va_dl', 'Download APK', 'APK ଡାଉନଲୋଡ୍')}</a></div>
+  <p class="note" style="margin-top:12px">{x('va_chk', 'File size must be about 83 MB. If your phone shows a smaller size, the download did not finish - download again.', 'ଫାଇଲ୍ ଆକାର ପ୍ରାୟ ୮୩ MB ହେବା ଉଚିତ। ଆପଣଙ୍କ ଫୋନ୍ କମ୍ ଦେଖାଇଲେ ଡାଉନଲୋଡ୍ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇନି - ପୁଣି ଡାଉନଲୋଡ୍ କରନ୍ତୁ।')}</p>
+ </div>
+ <div class="grid g2" style="margin-top:22px;align-items:start">
+  <div class="card rv"><h3>📲 {x('va_s', 'How to install', 'କିପରି ଇନଷ୍ଟଲ୍ କରିବେ')}</h3>
+   <ol style="padding-left:20px;color:var(--muted)">
+    <li>{x('va_s1', 'Tap Download APK. If Chrome warns about the file, choose "Download anyway".', 'Download APK ଟାପ୍ କରନ୍ତୁ। Chrome ଚେତାବନୀ ଦେଲେ "Download anyway" ବାଛନ୍ତୁ।')}</li>
+    <li>{x('va_s2', 'Open the downloaded file and tap Install. If asked, allow "Install unknown apps" for your browser.', 'ଡାଉନଲୋଡ୍ ଫାଇଲ୍ ଖୋଲି Install ଟାପ୍ କରନ୍ତୁ। ପଚାରିଲେ ବ୍ରାଉଜର ପାଇଁ "Install unknown apps" ଅନୁମତି ଦିଅନ୍ତୁ।')}</li>
+    <li><b>{x('va_s3', 'Install over the old app - do not uninstall,', 'ପୁରୁଣା ଆପ୍ ଉପରେ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ - ଅନଇନଷ୍ଟଲ୍ କରନ୍ତୁ ନାହିଁ,', )}</b> {x('va_s3b', 'so your data stays.', 'ଯେପରି ଡାଟା ରହିବ।')}</li>
+    <li>{x('va_s4', 'Open the app and log in with the email and password your super admin gave you.', 'ଆପ୍ ଖୋଲି ସୁପର ଆଡମିନ୍ ଦେଇଥିବା ଇମେଲ୍ ଓ ପାସୱାର୍ଡରେ ଲଗଇନ୍ କରନ୍ତୁ।')}</li>
+   </ol></div>
+  <div class="card rv d1"><h3>ℹ️ {x('va_n', 'Good to know', 'ଜାଣିବା ଭଲ')}</h3>
+   <ul style="padding-left:20px;color:var(--muted)">
+    <li>{x('va_n1', 'Update during no camp, one phone first. Make a backup before updating.', 'ଶିବିର ନଥିବା ବେଳେ ଅପଡେଟ୍ କରନ୍ତୁ, ପ୍ରଥମେ ଗୋଟିଏ ଫୋନ୍‌ରେ। ଅପଡେଟ୍ ପୂର୍ବରୁ ବ୍ୟାକଅପ୍ ନିଅନ୍ତୁ।')}</li>
+    <li>{x('va_n2', 'You need internet for the first login; later the app works offline at camps.', 'ପ୍ରଥମ ଲଗଇନ୍‌ରେ ଇଣ୍ଟରନେଟ୍ ଦରକାର; ପରେ ଶିବିରରେ ଅଫଲାଇନ୍ ଚାଲେ।')}</li>
+    <li>{x('va_n3', 'No login? Ask a KHAYF super admin. Donors do not need this app - they use Kalinga Raktabir on Google Play.', 'ଲଗଇନ୍ ନାହିଁ? KHAYF ସୁପର ଆଡମିନ୍‌ଙ୍କୁ ପଚାରନ୍ତୁ। ଦାତାଙ୍କୁ ଏହି ଆପ୍ ଦରକାର ନାହିଁ - ସେମାନେ Google Play ରେ କଳିଙ୍ଗ ରକ୍ତବୀର ବ୍ୟବହାର କରନ୍ତି।')}</li>
+   </ul>
+   <p><a href="https://mtpcode.com/apps/raktabir-admin.html" target="_blank" rel="noopener">{x('va_cl', 'See what is new (changelog)', 'ନୂଆ କଣ ଅଛି ଦେଖନ୍ତୁ (changelog)')}</a></p></div>
+ </div>
+</div></section>
+<script>fetch('data/admin-version.json').then(r=>r.json()).then(j=>{{if(j.version)document.getElementById('vaVer').textContent=j.version;if(j.apk)document.getElementById('vaBtn').href=j.apk;if(j.sizeMb)document.getElementById('vaSize').textContent=j.sizeMb+' MB'}}).catch(()=>{{}})</script>""",
+)
+HIDDEN = {"volunteer-app.html"}  # not in the sitemap
+
 # ------------------------------------------------------------------ write files
 def write(path, text):
     full = os.path.join(ROOT, path)
@@ -455,11 +491,12 @@ def write(path, text):
 
 def main():
     for fname, (title, desc, body) in PAGES.items():
-        write(fname, layout(fname, title, desc, body))
+        write(fname, layout(fname, title, desc, body,
+              '<meta name="robots" content="noindex">' if fname in HIDDEN else ""))
     write("404.html", layout("404.html", "Page not found – Kalinga Raktabir", "Page not found.",
           f'<section class="section center"><div class="wrap"><img class="big-drop" style="margin:0 auto 20px" src="assets/img/drop.svg" alt="" width="120"><h1>404</h1><p class="lead">{x("e404", "We could not find that page.", "ସେହି ପୃଷ୍ଠା ମିଳିଲା ନାହିଁ।")}</p><a class="btn" href="index.html">{x("e404b", "Go home", "ମୂଳପୃଷ୍ଠାକୁ ଯାଆନ୍ତୁ")}</a></div></section>'))
     write("assets/js/i18n.js", "window.I18N = " + json.dumps(OR, ensure_ascii=False, indent=0) + ";\n")
-    urls = "".join(f"<url><loc>{SITE_URL}{'' if f == 'index.html' else f}</loc></url>" for f in PAGES)
+    urls = "".join(f"<url><loc>{SITE_URL}{'' if f == 'index.html' else f}</loc></url>" for f in PAGES if f not in HIDDEN)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n")
     write("manifest.webmanifest", json.dumps({

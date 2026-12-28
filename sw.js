@@ -1,6 +1,6 @@
 /* Service worker: network first for pages, cached copy when offline. */
 const V = 'khayf-v1';
-const SHELL = ["./", "assets/css/style.css", "assets/js/app.js", "assets/js/i18n.js", "assets/img/drop.svg", "assets/img/logo.png", "index.html", "about.html", "camps.html", "updates.html", "gallery.html", "certificate.html", "donate.html", "need-blood.html", "contact.html"];
+const SHELL = ["./", "assets/css/style.css", "assets/js/app.js", "assets/js/i18n.js", "assets/img/drop.svg", "assets/img/logo.png", "index.html", "about.html", "camps.html", "updates.html", "gallery.html", "certificate.html", "donate.html", "need-blood.html", "contact.html", "volunteer-app.html"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== V).map(x => caches.delete(x)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {

@@ -20,6 +20,7 @@ Live: https://manoranjan2050.github.io/KHAYF-Website/ (custom domain can be adde
 | Long news stories | Edit `data/news.json` (`[{"title","body","date":"2026-12-27"}]`) |
 | Camp photos | `python tools/add_photos.py "C:/photos/camp" --album "Camp Dec 2026"` then commit + push |
 | New admin app release | Update `data/admin-version.json` (`version`, `build` = the +N of pubspec) - volunteers' phones then show an update note on the home screen |
+| Admin app APK for volunteers | Upload the APK as a GitHub Release asset (`gh release create admin-vX.Y.Z file.apk --repo manoranjan2050/KHAYF-Website`), then set `apk`, `version`, `build`, `sizeMb` in `data/admin-version.json` and `ADMIN_APK` in `tools/build.py`; page: `volunteer-app.html` (hidden from menu and sitemap) |
 | Team | Edit `data/team.json` (`{"members":[{"name","role","photo"}]}`); the section stays hidden while empty |
 | Texts, pages, translations | Edit `tools/build.py`, run `python tools/build.py`, commit the generated files |
 

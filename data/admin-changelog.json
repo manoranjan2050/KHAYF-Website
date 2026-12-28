@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.9.1",
+  "date": "28 Dec 2026",
+  "title": "Fresh install fills with data",
+  "notes": [
+   "Fixed: after a fresh install and login the donor list stayed empty until the app was reopened. It now appears by itself.",
+   "Added a green \"Downloading the donor list for the first time\" note and live numbers while the first sync runs (about a minute for 100 donors with photos)."
+  ]
+ },
+ {
   "version": "1.9.0",
   "date": "27 Dec 2026",
   "title": "Donations made before the app",

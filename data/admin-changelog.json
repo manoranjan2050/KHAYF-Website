@@ -1,0 +1,132 @@
+[
+ {
+  "version": "1.9.0",
+  "date": "27 Dec 2026",
+  "title": "Donations made before the app",
+  "notes": [
+   "Enter how many times a donor gave blood at earlier camps, and the date of the last one.",
+   "Certificate, share image, QR code, badges, leaderboard and eligibility use the real total (earlier + recorded).",
+   "Reports: donors with earlier donations are not counted as first-timers.",
+   "The totals are stored on the server and shown in the donor app and on the website."
+  ]
+ },
+ {
+  "version": "1.8.0",
+  "date": "27 Dec 2026",
+  "title": "Four roles",
+  "notes": [
+   "Super admin: the only role that can delete data, manage users, restore backups and read the audit log.",
+   "Admin: add and edit donors and donations, post camps and notices, reports. Cannot delete.",
+   "Volunteer: only add new donors and donations. Cannot edit or delete existing records.",
+   "View only: read only.",
+   "The server enforces the same rules. Admins get a simple Settings page with Backup."
+  ]
+ },
+ {
+  "version": "1.7.2",
+  "date": "27 Dec 2026",
+  "title": "What's new screen",
+  "notes": [
+   "About -> What's new: animated timeline of every version, with a NEW badge after each update."
+  ]
+ },
+ {
+  "version": "1.7.1",
+  "date": "27 Dec 2026",
+  "title": "SMS for donors without WhatsApp",
+  "notes": [
+   "SMS button next to WhatsApp on the donor profile (thanks + app link) and on every row of the Reminder list.",
+   "Short English text so one SMS is enough."
+  ]
+ },
+ {
+  "version": "1.7.0",
+  "date": "27 Dec 2026",
+  "title": "Photos, thanks and reminders",
+  "notes": [
+   "No-photo filter in the Donors list.",
+   "WhatsApp thanks message with the Play Store app link.",
+   "Reminder list: donors who can donate again, one tap to send.",
+   "Blue update note on the home screen when a newer version exists."
+  ]
+ },
+ {
+  "version": "1.6.1",
+  "date": "27 Dec 2026",
+  "title": "Certificate on every donor row",
+  "notes": [
+   "Certificate button on each donor: view it again, share as image or PDF.",
+   "Donors with several donations pick which certificate to open."
+  ]
+ },
+ {
+  "version": "1.6.0",
+  "date": "15 Dec 2026",
+  "title": "Reports and export",
+  "notes": [
+   "Reports per camp: units, donors, first-time donors, blood-group bars.",
+   "Share a WhatsApp summary or an Excel-friendly CSV (Odia names open correctly).",
+   "Odia spelling fixes and safer dialogs."
+  ]
+ },
+ {
+  "version": "1.5.0",
+  "date": "25 Nov 2026",
+  "title": "Login and roles",
+  "notes": [
+   "Login with email and password for every volunteer; roles stored on the server.",
+   "Users & roles screen: add user, change role, switch off, reset password.",
+   "The audit log shows the real account name for every action."
+  ]
+ },
+ {
+  "version": "1.4.0",
+  "date": "25 Nov 2026",
+  "title": "Camp-day toolkit",
+  "notes": [
+   "Camp-day mode: live count, blood-group tally, recent donors.",
+   "Check-in by mobile number or certificate QR with an eligibility warning.",
+   "Pre-donation screening with deferral reason and re-check date.",
+   "Duplicate detection and merge, leaderboard and Hero Donor certificate.",
+   "Audit log, fingerprint unlock and automatic safety copies."
+  ]
+ },
+ {
+  "version": "1.3.x",
+  "date": "25 Nov 2026",
+  "title": "Content for the donor app",
+  "notes": [
+   "Post camps, notices and community links shown in the donor app and on the website.",
+   "Publish signature, organisation name and theme to the donor app.",
+   "Developer card; privacy policy covers cloud sync."
+  ]
+ },
+ {
+  "version": "1.2.0",
+  "date": "25 Nov 2026",
+  "title": "Cloud sync",
+  "notes": [
+   "Offline-first two-way sync with Supabase, photos included.",
+   "One shared secret so any phone can verify any certificate; public verify page."
+  ]
+ },
+ {
+  "version": "1.1.0",
+  "date": "25 Nov 2026",
+  "title": "Signature and themes",
+  "notes": [
+   "Signature pad printed in the President section.",
+   "Certificate colour themes including Tiranga.",
+   "Edit and delete donors, badge settings, About and legal pages."
+  ]
+ },
+ {
+  "version": "1.0.0",
+  "date": "25 Nov 2026",
+  "title": "First release",
+  "notes": [
+   "Donor records with photo, instant certificate and share image with a signed QR code.",
+   "Scan & verify, emergency blood finder, backup and restore, English and Odia."
+  ]
+ }
+]

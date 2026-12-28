@@ -55,6 +55,11 @@
    <p><a href="https://mtpcode.com/apps/raktabir-admin.html" target="_blank" rel="noopener"><span data-i18n="va_cl">See what is new (changelog)</span></a></p></div>
  </div>
 </div></section>
+<section class="section" style="padding-top:0"><div class="wrap" style="max-width:820px">
+ <div class="center"><span class="eyebrow"><span data-i18n="vc_eb">Changelog</span></span><h2><span data-i18n="vc_t">What changed in every version</span></h2></div>
+ <div id="vaLog" style="margin-top:20px"></div>
+</div></section>
+<script>fetch('data/admin-changelog.json').then(r=>r.json()).then(l=>{var b=document.getElementById('vaLog');b.innerHTML=l.map(function(r,i){return '<details class="faq rv in"'+(i===0?' open':'')+'><summary><span><b>v'+r.version+'</b>'+(i===0?' <span class="tag pin">LATEST</span>':'')+' &middot; '+r.title+'</span><span class="note" style="font-weight:600">'+r.date+'</span></summary><div><ul style="padding-left:18px;margin:0">'+r.notes.map(function(n){return '<li>'+n.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</li>'}).join('')+'</ul></div></details>'}).join('')}).catch(function(){})</script>
 <script>fetch('data/admin-version.json').then(r=>r.json()).then(j=>{if(j.version)document.getElementById('vaVer').textContent=j.version;if(j.apk)document.getElementById('vaBtn').href=j.apk;if(j.sizeMb)document.getElementById('vaSize').textContent=j.sizeMb+' MB'}).catch(()=>{})</script>
 </main>
 <footer class="site-footer"><div class="wrap">

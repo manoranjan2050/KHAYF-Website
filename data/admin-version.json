@@ -1,7 +1,7 @@
 {
- "version": "1.9.1",
- "build": 18,
- "notes": "Fresh install now fills with the donor list after login",
+ "version": "1.9.2",
+ "build": 19,
+ "notes": "All donor photos download on a new phone",
  "sizeMb": 83,
- "apk": "https://github.com/manoranjan2050/KHAYF-Website/releases/download/admin-v1.9.1/Raktabir-Admin-1.9.1.apk"
+ "apk": "https://github.com/manoranjan2050/KHAYF-Website/releases/download/admin-v1.9.2/Raktabir-Admin-1.9.2.apk"
 }
